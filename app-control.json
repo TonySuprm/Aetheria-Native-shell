@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "pc_enabled": true,
+  "android_enabled": true,
+  "min_pc_version": "0.0.0",
+  "min_android_version": "0.0.0",
+  "title": "Aetheria Offline",
+  "message": "Aetheria has been temporarily disabled by the developer. Please check back later or install the latest release."
+}
