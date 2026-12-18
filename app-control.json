@@ -4,6 +4,12 @@
   "android_enabled": true,
   "min_pc_version": "0.0.0",
   "min_android_version": "0.0.0",
+  "play_store_package": "",
+  "play_store_version": "",
+  "play_store_url": "",
+  "ms_store_id": "",
+  "windows_store_version": "",
+  "windows_store_url": "",
   "title": "Aetheria Offline",
   "message": "Aetheria has been temporarily disabled by the developer. Please check back later or install the latest release."
 }
